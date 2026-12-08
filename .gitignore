@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build output
+build/
+dist/
+coverage/
+.vite/
+
+# Environment variables
+.env*
+!.env.example
+
+# Logs
+*.log
+
+# Local backups
+backups/
+
+# Design references
+docs/references/
+
+# Deployment
+.vercel/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.local
+
+# Internal project documentation
+docs/auditoria-contenido-actual-filuz.md
+
+# Visual design reference
+src/assets/images/Velocity_Logistics.png

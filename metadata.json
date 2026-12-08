@@ -1,0 +1,8 @@
+{
+  "name": "FILUZ, C.A. — Almacenes Generales de Depósito e In-Bond",
+  "description": "FILUZ, C.A. Almacenes Generales de Depósito e In-Bond en Puerto Cabello. Operaciones portuarias, manejo de carga, transporte y asesoría logística.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

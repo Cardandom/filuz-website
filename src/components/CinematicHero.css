@@ -1,0 +1,733 @@
+/* These styles are scoped to the first, pinned scene. */
+.filuz-hero {
+  overflow: hidden;
+  background: linear-gradient(180deg, #fff 0%, #fff 65%, #f8fafa 85%, #eaf3f2 100%);
+}
+
+.filuz-hero::before {
+  position: absolute;
+  inset: 0;
+  content: '';
+  background: radial-gradient(ellipse at 50% 48%, rgba(255, 255, 255, 0.12), transparent 62%);
+  pointer-events: none;
+}
+
+.filuz-hero__globe {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: min(66.667%, 88vw);
+  transform: translateY(-50%);
+}
+
+.filuz-hero__globe canvas {
+  opacity: 0.24;
+}
+
+.filuz-hero__layout {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  margin: 0 auto;
+  padding: clamp(112px, 15vh, 148px) clamp(24px, 4.5vw, 72px) clamp(88px, 11vh, 112px);
+  pointer-events: none;
+}
+
+.filuz-hero__main {
+  position: relative;
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+}
+
+.filuz-hero__images {
+  position: absolute;
+  inset: 0;
+}
+
+.filuz-hero__image {
+  position: absolute;
+  top: 50%;
+  width: min(19%, 250px);
+  height: clamp(190px, 34vh, 340px);
+  margin: 0;
+  overflow: hidden;
+  border: 5px solid rgba(255, 255, 255, 0.8);
+  border-radius: 20px;
+  background: #c9d9d8;
+  box-shadow: 0 20px 55px rgba(16, 43, 63, 0.18);
+}
+
+.filuz-hero__image--port {
+  left: 0;
+  transform: translateY(-43%);
+}
+
+.filuz-hero__image--warehouse {
+  right: 0;
+  transform: translateY(-58%);
+  background: #fff;
+}
+
+.filuz-hero__image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.filuz-hero__image--port img {
+  object-position: 66% center;
+}
+
+.filuz-hero__image--warehouse img {
+  width: 120%;
+  max-width: none;
+  object-position: left 55%;
+  transform: translateX(15%);
+  mask-image: linear-gradient(to right, transparent, #000 4%);
+}
+
+.filuz-hero__image::after {
+  position: absolute;
+  inset: 35% 0 0;
+  content: '';
+  background: linear-gradient(transparent, rgba(16, 43, 63, 0.3));
+}
+
+.filuz-hero__image figcaption {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  left: 16px;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: #fff;
+}
+
+.filuz-hero__image figcaption span {
+  color: #bfe5df;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.filuz-hero__image figcaption strong {
+  font-size: 14px;
+  line-height: 1.2;
+}
+
+.filuz-hero__copy {
+  position: relative;
+  z-index: 1;
+  width: min(60%, 760px);
+  text-align: center;
+}
+
+.filuz-hero__eyebrow {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-bottom: clamp(14px, 2vh, 20px);
+  color: #006f70;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.filuz-hero__eyebrow-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ff9500;
+  box-shadow: 0 0 0 4px rgba(255, 149, 0, 0.14);
+}
+
+.filuz-hero__eyebrow-separator {
+  color: #9aafad;
+}
+
+.filuz-hero__copy h1 {
+  margin: 0;
+  color: #102b3f;
+  font-size: clamp(2.55rem, 4.1vw, 4.2rem);
+  font-weight: 800;
+  letter-spacing: -0.055em;
+  line-height: 1.06;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.filuz-hero__copy h1 span {
+  color: #087e80;
+}
+
+.filuz-hero__copy p {
+  max-width: 570px;
+  margin: clamp(15px, 2.3vh, 23px) auto 0;
+  color: #526871;
+  font-size: clamp(0.9rem, 1.15vw, 1.08rem);
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+
+.filuz-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: clamp(19px, 3vh, 29px);
+  pointer-events: auto;
+}
+
+.filuz-hero__primary-action,
+.filuz-hero__secondary-action {
+  display: inline-flex;
+  min-height: 49px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 21px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 750;
+  text-decoration: none;
+  transition: background-color 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.filuz-hero__primary-action {
+  color: #102b3f;
+  background: #ff9500;
+  box-shadow: 0 10px 25px rgba(255, 149, 0, 0.22);
+}
+
+.filuz-hero__primary-action:hover {
+  background: #ffad38;
+}
+
+.filuz-hero__primary-action svg {
+  width: 16px;
+  height: 16px;
+}
+
+.filuz-hero__secondary-action {
+  border-color: #bfd2d1;
+  color: #102b3f;
+  background: #fff;
+}
+
+.filuz-hero__secondary-action:hover {
+  border-color: #087e80;
+  background: #fff;
+}
+
+.filuz-hero__highlights {
+  position: relative;
+  display: grid;
+  flex: 0 0 auto;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: min(100%, 960px);
+  margin: 0 auto;
+  overflow: hidden;
+  border: 1px solid rgba(207, 224, 221, 0.95);
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 14px 40px rgba(16, 43, 63, 0.1);
+}
+
+.filuz-hero__highlight {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+  padding: 15px 22px;
+}
+
+.filuz-hero__highlight + .filuz-hero__highlight {
+  border-left: 1px solid #dce9e7;
+}
+
+.filuz-hero__highlight-icon {
+  display: grid;
+  flex: 0 0 40px;
+  height: 40px;
+  place-items: center;
+  border-radius: 12px;
+  color: #087e80;
+  background: #e7f3f0;
+}
+
+.filuz-hero__highlight-icon svg {
+  width: 20px;
+  height: 20px;
+  stroke-width: 1.7;
+}
+
+.filuz-hero__highlight strong,
+.filuz-hero__highlight small {
+  display: block;
+}
+
+.filuz-hero__highlight strong {
+  color: #102b3f;
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+@media (min-width: 1101px) {
+  /* The reference uses broad image wings framing an open central composition. */
+  .filuz-hero__images {
+    top: -8%;
+    right: calc(0px - clamp(24px, 4.5vw, 72px));
+    bottom: -12%;
+    left: calc(0px - clamp(24px, 4.5vw, 72px));
+  }
+
+  .filuz-hero__image {
+    top: 0;
+    width: 45%;
+    height: 100%;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    transform: none;
+  }
+
+  .filuz-hero__image--port {
+    clip-path: polygon(0 0, 100% 0, 28% 100%, 0 100%);
+  }
+
+  .filuz-hero__image--warehouse {
+    clip-path: polygon(30% 0, 100% 0, 100% 100%, 0 100%);
+  }
+
+  .filuz-hero__image::after {
+    inset: 0;
+  }
+
+  .filuz-hero__image--port::after {
+    background:
+      linear-gradient(90deg, transparent 25%, rgba(255, 255, 255, 0.5) 100%),
+      linear-gradient(180deg, rgba(255, 255, 255, 0.12), transparent 45%);
+  }
+
+  .filuz-hero__image--warehouse::after {
+    background:
+      linear-gradient(270deg, transparent 25%, rgba(255, 255, 255, 0.5) 100%),
+      linear-gradient(180deg, rgba(255, 255, 255, 0.12), transparent 45%);
+  }
+
+  .filuz-hero__image figcaption {
+    display: none;
+  }
+
+  .filuz-hero__copy::before {
+    position: absolute;
+    z-index: -1;
+    inset: -18% -14%;
+    content: '';
+    background: radial-gradient(ellipse, rgba(255, 255, 255, 0.7) 20%, rgba(255, 255, 255, 0.5) 55%, transparent 75%);
+    pointer-events: none;
+  }
+
+  .filuz-hero__highlights {
+    z-index: 2;
+    width: min(100%, 1100px);
+  }
+
+  .filuz-hero__highlight {
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    padding: 12px 20px;
+    text-align: center;
+  }
+
+  .filuz-hero__highlight-icon {
+    flex-basis: auto;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+  }
+}
+
+.filuz-hero__highlight small {
+  margin-top: 3px;
+  color: #526871;
+  font-size: 11px;
+  line-height: 1.3;
+}
+
+@media (min-width: 769px) and (max-width: 1100px) {
+  .filuz-hero__layout {
+    padding-top: clamp(105px, 13vh, 135px);
+  }
+
+  .filuz-hero__main {
+    flex-direction: column;
+    gap: clamp(14px, 2.4vh, 24px);
+  }
+
+  .filuz-hero__copy {
+    order: 1;
+    width: min(100%, 720px);
+  }
+
+  .filuz-hero__copy h1 {
+    font-size: clamp(2.5rem, 5.8vw, 3.8rem);
+  }
+
+  .filuz-hero__images {
+    position: relative;
+    inset: auto;
+    display: flex;
+    order: 2;
+    justify-content: center;
+    gap: 14px;
+    width: min(100%, 560px);
+  }
+
+  .filuz-hero__image {
+    position: relative;
+    top: auto;
+    right: auto;
+    left: auto;
+    width: 50%;
+    height: clamp(80px, 14vh, 135px);
+    border-width: 3px;
+    border-radius: 14px;
+    transform: none;
+  }
+
+  .filuz-hero__image figcaption {
+    right: 12px;
+    bottom: 10px;
+    left: 12px;
+  }
+
+}
+
+
+@media (min-width: 769px) and (max-width: 1100px) and (max-height: 650px) {
+  .filuz-hero__layout {
+    padding-top: 92px;
+    padding-bottom: 65px;
+  }
+
+  .filuz-hero__main {
+    gap: 8px;
+  }
+
+  .filuz-hero__copy p {
+    margin-top: 8px;
+    line-height: 1.35;
+  }
+
+  .filuz-hero__actions {
+    margin-top: 10px;
+  }
+
+  .filuz-hero__image {
+    height: 55px;
+  }
+
+  .filuz-hero__highlight {
+    padding-top: 6px;
+    padding-bottom: 6px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1100px) and (max-height: 650px) {
+  .filuz-hero__copy h1 {
+    font-size: clamp(2.2rem, min(5vw, 7vh), 3.25rem);
+  }
+}
+
+@media (min-width: 1101px) and (max-height: 700px) {
+  .filuz-hero__layout {
+    padding-top: 105px;
+    padding-bottom: 75px;
+  }
+
+  .filuz-hero__copy h1 {
+    font-size: clamp(2.35rem, min(3.8vw, 7.5vh), 3.6rem);
+  }
+
+  .filuz-hero__image {
+    height: clamp(150px, 30vh, 220px);
+  }
+
+  .filuz-hero__highlight {
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+}
+
+/* On smaller screens, the images form two full-width layers behind the hero. */
+@media (min-width: 769px) and (max-width: 1100px) {
+  .filuz-hero__layout {
+    z-index: auto;
+  }
+
+  .filuz-hero__image--warehouse img {
+    object-position: center;
+  }
+
+  .filuz-hero__globe {
+    z-index: 1;
+  }
+
+  .filuz-hero__images {
+    position: absolute;
+    z-index: 0;
+    inset: 0 calc(0px - clamp(24px, 4.5vw, 72px));
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    width: auto;
+  }
+
+  .filuz-hero__image {
+    flex: 1 1 50%;
+    width: 100%;
+    height: 50%;
+    min-height: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .filuz-hero__image::after {
+    inset: 0;
+    background: rgba(255, 255, 255, 0.72);
+  }
+
+  .filuz-hero__image figcaption {
+    display: none;
+  }
+
+  .filuz-hero__copy,
+  .filuz-hero__highlights {
+    z-index: 2;
+  }
+}
+
+/* The mobile hero uses independent full-height background, text and action layers. */
+@media (max-width: 768px) {
+  body:has(#inicio .filuz-hero__scroll-hint) header.fixed {
+    background-color: transparent;
+    background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0));
+    border-color: transparent;
+    box-shadow: none;
+    backdrop-filter: none;
+  }
+
+  .filuz-hero {
+    bottom: auto;
+    height: 100vh;
+    height: 100dvh;
+  }
+
+  .filuz-hero__layout {
+    z-index: auto;
+    justify-content: flex-end;
+    gap: 14px;
+    padding: 0 16px max(18px, env(safe-area-inset-bottom));
+  }
+
+  .filuz-hero__main,
+  .filuz-hero__copy {
+    display: contents;
+  }
+
+  .filuz-hero__images {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .filuz-hero__image {
+    position: absolute;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 56%;
+    min-height: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    clip-path: none;
+    transform: none;
+  }
+
+  .filuz-hero__image--port {
+    z-index: 1;
+    top: 0;
+    -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
+  }
+
+  .filuz-hero__image--warehouse {
+    top: 44%;
+  }
+
+  .filuz-hero__image--warehouse img {
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transform: none;
+    mask-image: none;
+  }
+
+  .filuz-hero__image::after {
+    inset: 0;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.32), rgba(255, 255, 255, 0.58));
+  }
+
+  .filuz-hero__image figcaption,
+  .filuz-hero__scroll-hint {
+    display: none;
+  }
+
+  .filuz-hero__globe {
+    z-index: 1;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  /* Compensate for the camera's existing vertical offset without changing Three.js. */
+  .filuz-hero__globe > div {
+    transform: translateY(-14%);
+  }
+
+  .filuz-hero__globe canvas {
+    -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
+  }
+
+  .filuz-hero__text {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    left: 50%;
+    width: min(calc(100% - 32px), 560px);
+    transform: translate(-50%, -50%);
+    text-align: center;
+  }
+
+  .filuz-hero__eyebrow {
+    gap: 7px;
+    margin-bottom: 12px;
+    color: #00696b;
+    font-size: clamp(10px, 2.8vw, 12px);
+    letter-spacing: 0.09em;
+  }
+
+  .filuz-hero__copy h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(3rem, 15vw, 4.25rem);
+    line-height: 1.05;
+    white-space: nowrap;
+  }
+
+  .filuz-hero__copy p {
+    max-width: 390px;
+    margin: 14px auto 0;
+    color: #173746;
+    font-size: clamp(16px, 4.2vw, 18px);
+    line-height: 1.5;
+  }
+
+  .filuz-hero__actions {
+    position: relative;
+    z-index: 2;
+    flex: 0 0 auto;
+    gap: 8px;
+    width: 100%;
+    margin: 0;
+  }
+
+  .filuz-hero__primary-action,
+  .filuz-hero__secondary-action {
+    min-height: 44px;
+    padding: 0 13px;
+    font-size: 12px;
+  }
+
+  .filuz-hero__highlights {
+    z-index: 2;
+    flex: 0 0 auto;
+    width: 100%;
+    margin: 0;
+    border-radius: 12px;
+  }
+
+  .filuz-hero__highlight {
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    padding: 9px 3px;
+    text-align: center;
+  }
+
+  .filuz-hero__highlight-icon {
+    flex-basis: auto;
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+  }
+
+  .filuz-hero__highlight-icon svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  .filuz-hero__highlight strong {
+    font-size: clamp(9px, 2.5vw, 11px);
+    line-height: 1.2;
+  }
+
+  .filuz-hero__highlight small {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) and (max-height: 560px) {
+  .filuz-hero__text {
+    top: 43%;
+  }
+
+  .filuz-hero__copy h1 {
+    font-size: clamp(2.3rem, 10vw, 3rem);
+  }
+
+  .filuz-hero__copy p {
+    margin-top: 8px;
+    font-size: 14px;
+    line-height: 1.35;
+  }
+}
+
+
+
+
